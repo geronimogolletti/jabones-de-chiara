@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>¿Cómo funcionan los jabones? — Guía interactiva</title>
+  <meta name="description" content="Explicación clara y visual sobre cómo funcionan los jabones: estructura, micelas, diferencias entre sólido y líquido, consejos de uso y actividades." />
+  <style>
+    :root{--bg:#f6fbff;--card:#ffffff;--accent:#0b6cf0;--muted:#556;--radius:16px}
+    *{box-sizing:border-box;font-family:Inter,Segoe UI,Roboto,Arial,sans-serif}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#eef6ff);color:var(--muted);line-height:1.45}
+    header{padding:36px 20px 12px;display:flex;align-items:center;gap:18px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,#bfe9ff,#fff);display:grid;place-items:center;box-shadow:0 6px 18px rgba(11,108,240,.08)}
+    .container{max-width:980px;margin:20px auto;padding:0 18px}
+    h1{margin:0;font-size:1.6rem;color:#05253d}
+    p.lead{margin:.4rem 0 0;color:#234;opacity:.9}
+    .grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:18px}
+    @media(min-width:880px){.grid{grid-template-columns:1fr 360px}}
+    .card{background:var(--card);border-radius:var(--radius);padding:18px;box-shadow:0 6px 30px rgba(18,52,80,.06)}
+    .section-title{display:flex;align-items:center;gap:12px}
+    .section-title h2{margin:0;font-size:1.05rem;color:#083059}
+    .micro{font-size:.88rem;color:#446;opacity:.85}
+    ul{padding-left:1.1rem}
+    .feature{display:flex;gap:12px;align-items:flex-start}
+    .icon{width:56px;height:56px;border-radius:10px;background:linear-gradient(180deg,#eaf6ff,#fff);display:grid;place-items:center;box-shadow:inset 0 -6px 18px rgba(11,108,240,.04)}
+    .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+    .btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;display:inline-block;font-weight:600}
+    .btn.secondary{background:transparent;color:var(--accent);border:1px solid rgba(11,108,240,.12)}
+    .qr-wrap{display:grid;place-items:center;padding:12px}
+    .qr-wrap img{width:100%;max-width:260px;border-radius:8px}
+    .code{background:#082035;color:#cfe8ff;padding:10px;border-radius:8px;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Roboto Mono,monospace;font-size:.95rem}
+    footer{padding:20px;text-align:center;color:#234;opacity:.7}
+    .micelle{display:flex;gap:10px;flex-wrap:wrap}
+    .micelle .bubble{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,#fff,#e6f4ff);box-shadow:0 6px 18px rgba(6,80,160,.06);border:1px solid rgba(11,108,240,.06)}
+    details{margin-top:12px}
+  </style>
+</head>
+<body>
+  <header class="container">
+    <div class="logo" aria-hidden>
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4 12c0 4.418 3.582 8 8 8s8-3.582 8-8S16.418 4 12 4 4 7.582 4 12z" fill="#0b6cf0" opacity=".12"/>
+        <path d="M7 11c1-3 4-5 5-5s4 2 5 5c-.5 1-2 3-5 6-3-3-4.5-5-5-6z" fill="#0b6cf0"/>
+      </svg>
+    </div>
+    <div>
+      <h1>¿Cómo funcionan los jabones?</h1>
+      <p class="lead">Explicación visual y sencilla sobre la estructura y el mecanismo de limpieza de los jabones, con ejemplos y consejos prácticos.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <section class="card" aria-labelledby="intro">
+        <div class="section-title">
+          <h2 id="intro">Introducción rápida</h2>
+        </div>
+        <p class="micro">Los jabones limpian quitando la grasa y la suciedad gracias a su doble naturaleza: una parte atrae el agua (hidrofílica) y otra atrae la grasa (hidrofóbica). Aquí lo explicamos paso a paso con ilustraciones sencillas.</p>
+
+        <hr style="margin:12px 0;border:none;border-top:1px solid #eef6ff" />
+
+        <div class="feature">
+          <div class="icon" aria-hidden>
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 12h16" stroke="#0b6cf0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <strong>¿Qué es un jabón?</strong>
+            <p class="micro" style="margin:.2rem 0">Una molécula jabón típica (sal sódica de un ácido graso) tiene una «cola» hidrófoba que ama la grasa y una «cabeza» hidrófila que ama el agua.</p>
+          </div>
+        </div>
+
+        <h3 style="margin-top:14px;color:#0b6cf0">Cómo actúa (en 3 pasos)</h3>
+        <ol>
+          <li>Cuando frotás con agua, las colas hidrófobas se adhieren a la grasa y la suciedad.</li>
+          <li>Al agitar, las colas forman micelas: pequeñas estructuras con las colas hacia adentro y las cabezas hacia afuera.</li>
+          <li>Las micelas atrapan la grasa y permiten que se disperse en el agua para enjuagarla.</li>
+        </ol>
+
+        <div style="margin-top:12px">
+          <strong>¿Por qué la espuma?</strong>
+          <p class="micro">La espuma no es necesaria para limpiar, pero indica que el jabón está dispersando la suciedad y que se están formando burbujas debido a tensioactivos y aire.</p>
+        </div>
+
+        <details>
+          <summary style="cursor:pointer;font-weight:600;margin-top:10px">Ver detalle químico (opcional)</summary>
+          <p class="micro">Los jabones son sales de ácidos grasos: R–COO⁻ Na⁺. En soluciones acuosas el anión R–COO⁻ es el que actúa como tensioactivo. Las micelas reducen la tensión superficial del agua y aíslan las fases grasas.</p>
+        </details>
+
+        <div style="margin-top:14px">
+          <strong>Consejo rápido:</strong>
+          <p class="micro">Frotá al menos 20 segundos con jabón y agua para asegurar que las micelas atrapen la suciedad y se enjuaguen correctamente.</p>
+        </div>
+
+      </section>
+
+      <aside class="card" aria-labelledby="qr">
+        <div class="section-title">
+          <h2 id="qr">Compartir esta página</h2>
+        </div>
+        <p class="micro">Generá un QR que apunte a esta misma página (ideal para imprimir o mostrar en pantalla).</p>
+        <div class="qr-wrap">
+          <img id="qrImg" alt="Código QR" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><rect width='100%' height='100%' fill='%23f3f7ff'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23084aa6' font-family='Arial' font-size='18'>Presioná "Generar QR"</text></svg>" />
+        </div>
+        <div class="cta">
+          <a class="btn" id="genQr">Generar QR</a>
+          <a class="btn secondary" id="descargar">Descargar HTML</a>
+        </div>
+        <p class="micro" style="margin-top:12px">Si vas a publicar la página en Internet, el QR funcionará automáticamente al apuntar a su URL pública.</p>
+      </aside>
+
+      <section class="card" style="grid-column:1/-1" aria-labelledby="micelles">
+        <div class="section-title">
+          <h2 id="micelles">Micelas & Visualización</h2>
+        </div>
+        <p class="micro">Imaginá una pelota (micela) donde la grasa queda en el centro y el agua rodea la pelota — así el agua puede llevarse la grasa cuando enjuagás.</p>
+        <div class="micelle" style="margin-top:12px">
+          <div class="bubble">R–</div>
+          <div class="bubble">COO⁻</div>
+          <div class="bubble">Na⁺</div>
+          <div class="bubble">Agua</div>
+        </div>
+
+        <hr style="margin:14px 0;border:none;border-top:1px solid #f0f6ff" />
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:6px">
+          <div class="card" style="padding:12px">
+            <strong>Jabón sólido vs líquido</strong>
+            <p class="micro">El jabón sólido suele fabricarse por saponificación con hidróxido de sodio; los líquidos usan hidróxido de potasio o tensioactivos sintéticos. Ambos limpian, pero la sensación y la conservación difieren.</p>
+          </div>
+          <div class="card" style="padding:12px">
+            <strong>Tensioactivos sintéticos</strong>
+            <p class="micro">Los shampoos y geles a menudo usan surfactantes sintéticos (SLS, SLES, etc.) que tienen propiedades similares y pueden espumar más o menos.</p>
+          </div>
+          <div class="card" style="padding:12px">
+            <strong>Impacto ambiental</strong>
+            <p class="micro">Los jabones biodegradables y con grasas vegetales suelen tener menor impacto que detergentes no biodegradables. Buscá etiquetas y certificaciones.</p>
+          </div>
+        </div>
+
+      </section>
+
+      <section class="card" style="grid-column:1/-1" aria-labelledby="actividades">
+        <div class="section-title"><h2 id="actividades">Actividades prácticas</h2></div>
+        <ul>
+          <li><strong>Experimento micela:</strong> mezclá aceite con agua y agregá una gota de jabón; observá cómo el aceite se dispersa.</li>
+          <li><strong>Compará jabones:</strong> probá un jabón sólido, un jabón líquido y un detergente; notá diferencias en espuma, sensación y olor.</li>
+          <li><strong>Huella ecológica:</strong> investigá ingredientes en la etiqueta y compará biodegradabilidad.</li>
+        </ul>
+      </section>
+
+      <section class="card" style="grid-column:1/-1" aria-labelledby="recursos">
+        <div class="section-title"><h2 id="recursos">Recursos & Bibliografía</h2></div>
+        <p class="micro">Artículos y libros de química general, además de fichas técnicas de fabricantes. (Si querés, puedo agregar enlaces y citas exactas.)</p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <small>Creado con ❤️ — Diseño responsivo y accesible. Podés descargar este archivo o publicarlo en GitHub Pages, Netlify o tu servidor.</small>
+    </div>
+  </footer>
+
+  <script>
+    // Generar QR usando api.qrserver.com
+    const genBtn = document.getElementById('genQr');
+    const qrImg = document.getElementById('qrImg');
+    const descargar = document.getElementById('descargar');
+
+    genBtn.addEventListener('click',()=>{
+      const url = location.href;
+      const api = 'https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=' + encodeURIComponent(url);
+      qrImg.src = api;
+      genBtn.textContent = 'QR generado';
+      genBtn.classList.add('disabled');
+    });
+
+    // Descargar HTML
+    descargar.addEventListener('click',()=>{
+      const blob = new Blob([document.documentElement.outerHTML],{type:'text/html'});
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'como-funcionan-los-jabones.html';
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+  </script>
+</body>
+</html>
